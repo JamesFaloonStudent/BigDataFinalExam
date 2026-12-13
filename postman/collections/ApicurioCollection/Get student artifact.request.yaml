@@ -1,0 +1,5 @@
+$kind: http-request
+id: a1f2385edff1149b3483080a
+name: Get student artifact
+method: GET
+url: http://localhost:8086/apis/registry/v3/groups/my-group/artifacts/student
