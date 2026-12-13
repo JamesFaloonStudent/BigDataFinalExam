@@ -1,0 +1,8 @@
+[
+  {"Invoice_Num": "1", "Invoice_Date": "2025/03/01", "Invoice_Amount": 2400, "Products": ["11123334", "11123335"]},
+  {"Invoice_Num": "2", "Invoice_Date": "2025/03/02", "Invoice_Amount": 5600, "Products": ["11123338", "11123341"]},
+  {"Invoice_Num": "3", "Invoice_Date": "2025/03/02", "Invoice_Amount": 500, "Products": ["11123340"]},
+  {"Invoice_Num": "4", "Invoice_Date": "2025/03/03", "Invoice_Amount": 2300, "Products": ["11123336", "11123343", "11123334"]}
+]
+
+
