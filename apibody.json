@@ -1,0 +1,10 @@
+{
+  "artifactId": "student",
+  "artifactType": "AVRO",
+  "firstVersion": {
+    "content": {
+      "content": "{\"type\":\"record\",\"name\":\"Student\",\"fields\":[{\"name\":\"number\",\"type\":\"string\"},{\"name\":\"name\",\"type\":\"string\"},{\"name\":\"gpa\",\"type\":\"float\"},{\"name\":\"program\",\"type\":\"string\"}]}",
+      "contentType": "application/json"
+    }
+  }
+}
