@@ -10,6 +10,7 @@ try :
                              value_deserializer=lambda v : v.decode('utf-8')
                              )
 
+
     
     for message in consumer:
         if int(message.value.split("=")[1]) % 2 == 1:
